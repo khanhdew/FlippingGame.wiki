@@ -13,24 +13,10 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Welcome.md",
+                "file": "Demo/Note1.md",
                 "mode": "source",
                 "source": false
               }
-            }
-          }
-        ]
-      },
-      {
-        "id": "1fb4df017853b639",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "615dcb144123e567",
-            "type": "leaf",
-            "state": {
-              "type": "graph",
-              "state": {}
             }
           }
         ]
@@ -99,7 +85,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Welcome.md",
+                "file": "Demo/Note1.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -116,7 +102,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Welcome.md",
+                "file": "Demo/Note1.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -139,7 +125,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Welcome.md"
+                "file": "Demo/Note1.md"
               }
             }
           }
@@ -162,6 +148,9 @@
   },
   "active": "fed21c6b6787cdd4",
   "lastOpenFiles": [
-    "Welcome.md"
+    "Demo/Quy tắc viết note.md",
+    "Demo/Note1.md",
+    "Welcome.md",
+    "Demo"
   ]
 }
